@@ -1,84 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <meta charset="UTF-8" />
-   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   <title>InternKey - The Vision</title>
-   <link rel="stylesheet" href="style.css" />
-   <link rel="preconnect" href="https://fonts.googleapis.com" />
-   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Intern Key - The Vision</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
 
-   <!-- ———— NAVBAR ————————————————————————————————————————————————————————— -->
-   <nav class="navbar">
-      <!-- ——— NAVBAR - LOGO ——— -->
-      <div class="nav-logo">
-         <div class="icon-logo">
-            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-               <rect x="4" y="4" width="14" height="14" rx="3" fill="#1B2FE8"/>
-               <rect x="22" y="4" width="14" height="14" rx="3" fill="#1B2FE8" opacity="0.5"/>
-               <rect x="4" y="22" width="14" height="14" rx="3" fill="#1B2FE8" opacity="0.5"/>
-               <rect x="22" y="22" width="14" height="14" rx="3" fill="#1B2FE8"/>
-            </svg>
-         </div>
+  <!-- ── NAVBAR ─────────────────────────────────────────────── -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="14" height="14" rx="3" fill="#1B2FE8"/>
+          <rect x="22" y="4" width="14" height="14" rx="3" fill="#1B2FE8" opacity="0.5"/>
+          <rect x="4" y="22" width="14" height="14" rx="3" fill="#1B2FE8" opacity="0.5"/>
+          <rect x="22" y="22" width="14" height="14" rx="3" fill="#1B2FE8"/>
+        </svg>
+      </div>
+      <span class="logo-name">InternKey</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">BEU</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="nav-cta">Let's Talk</button>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ───────────────────────────────────────────────── -->
+  <section class="hero">
+
+    <!-- Decorative dots -->
+    <div class="dot-grid dot-grid--tl"></div>
+    <div class="dot-grid dot-grid--tr"></div>
+    <div class="dot-grid dot-grid--br"></div>
+
+    <!-- Left column -->
+    <div class="hero-left">
+      <p class="hero-sub reveal">Hi, we are</p>
+      <h1 class="hero-title reveal delay-1">
+        INTERN<br>
+        <span class="hero-title--accent">KEY</span>
+      </h1>
+      <p class="hero-desc reveal delay-2">
+        With a passion for clean, intuitive, and effective design,
+        we craft digital products that elevate user engagement —
+        delivering aesthetic and interactive experiences that make a lasting impact.
+      </p>
+
+      <div class="hero-actions reveal delay-3">
+        <a href="#" class="btn btn--primary">Contact Us</a>
+        <a href="#" class="btn btn--outline">Portfolio</a>
       </div>
 
-      <!-- ——— NAVBAR - MENU ——— -->
-      <ul class="nav-links">
-         <li><a href="#">Home</a></li>
-         <li><a href="#">Services</a></li>
-         <li><a href="#">Careers</a></li>
-         <li><a href="#">About Us</a></li>
-         <li><a href="#">BEU</a></li>
-         <li><a href="#">Contact</a></li>
-      </ul>
+      <!-- Stats row -->
+      <div class="hero-stats reveal delay-4">
+        <div class="stat">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Projects Done</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">20+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+      </div>
+    </div>
 
-      <button class="nav-cta">Let's Talk</button>
+    <!-- Right column – portrait area -->
+    <div class="hero-right">
+      <!-- Orbital ring -->
+      <div class="orbit-ring"></div>
 
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-         <span class="bar"></span>
-         <span class="bar"></span>
-         <span class="bar"></span>
-      </button>
-   </nav>
-
-   <!-- ——— HERO ————————————————————————————————————————————————————————— -->
-   <section class="hero">
-
-      <!-- ——— DECORATION DOTS ——— -->
-      <div class="dot-grid dot-grid--tl"></div>
-      <div class="dot-grid dot-grid--tr"></div>
-      <div class="dot-grid dot-grid--br"></div>
-
-      <!-- ——— LEFT COLUMN ——— -->
-      <div class="hero-left">
-         <p class="hero-sub reveal">Hi, We Are...</p>
-         <h1 class="hero-title reveal delay-1">
-            Intern <br>
-            <span class="hero-title--accent">Key</span>
-         </h1>
-
-         <p class="hero-desc reveal delay-2">
-            We are a team of passionate professionals dedicated to providing exceptional services and solutions for the students pursuing their Graduate degrees.
-         </p>
-         
-         <!-- ——— HERO ACTION BTNS ——— -->
-         <div class="hero-actions reveal delay-3">
-            <a href="#" class="btn btn--primary">Contact Us</a>
-            <a href="#" class="btn btn--outline">Portfolio</a>
-         </div>
-
-         <!-- ——— STAT ROWS ——— -->
-
-
-
+      <!-- Avatar placeholder -->
+      <div class="avatar-wrap">
+        <div class="avatar-bg"></div>
+        <div class="avatar-initials">IK🗝️</div>
       </div>
 
+      <!-- Floating review card -->
+      <div class="float-card float-card--review">
+        <div class="review-avatar">👤</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">20+ Customer Reviews</p>
+        </div>
+      </div>
 
-   </section>
+      <!-- Floating badge -->
+      <div class="float-card float-card--badge">
+        <span class="badge-icon">🛡️</span>
+      </div>
 
-   
+      <!-- Social links -->
+      <div class="float-card float-card--social">
+        <a href="#" class="social-btn" style="background:#1877F2;">
+          <svg viewBox="0 0 24 24" fill="white"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-btn" style="background:#229ED9;">
+          <svg viewBox="0 0 24 24" fill="white"><path d="M21.2 4.4L2.4 11.6c-1.3.5-1.3 1.3 0 1.8l4.6 1.4 1.5 4.9c.3.8 1 .8 1.5.3l2.3-2.2 4.7 3.5c.9.5 1.5.3 1.7-.8L22 5.5c.3-1.3-.4-1.7-1.7-1.1zm-8.5 11l-1.3 3.8-.9-3.3L18 7.3 12.7 15.4z"/></svg>
+        </a>
+        <a href="#" class="social-btn" style="background:#0A66C2;">
+          <svg viewBox="0 0 24 24" fill="white"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2" fill="white"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES STRIP ─────────────────────────────────────── -->
+  <section class="services">
+    <h2 class="services-heading">What We Do</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Internship & Placements</h3>
+        <p>Connecting talented students with industry opportunities.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔍</div>
+        <h3>Skill Training</h3>
+        <p>Enhancing your skills with hands-on training and real-world applications.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>BEU PYQ</h3>
+        <p>Providing practice question banks for BEU students.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Mobile Apps</h3>
+        <p>Seamless cross-platform experiences for every device.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Intersection Observer for reveal animations
+    const els = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.15 });
+    els.forEach(el => obs.observe(el));
+
+    // Hamburger toggle (mobile)
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+  </script>
 </body>
 </html>
