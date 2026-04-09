@@ -3,184 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>InternKey - BEU Page</title>
+    <title>Intern Key Startup</title>
     <link rel="stylesheet" href="style.css">
     
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-    <nav class="navbar">
-        <!-- Left: Logo + Name -->
-        <div class="nav-left">
-            <div class="logo-circle">
-                <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-            <span class="brand-name">InternKey</span>
-        </div>
-
-        <!-- Center: Search Bar -->
-        <div class="nav-center">
-            <div class="search-box">
-                <i class="fa-solid fa-magnifying-glass search-icon"></i>
-                <input type="text" placeholder="Search internships...">
-            </div>
-        </div>
-
-        <!-- Right: Menu + Notification + Profile -->
-        <div class="nav-right">
-            <ul class="nav-menu">
-                <li><a href="#">Internship</a></li>
-                
-                <li class="dropdown">
-                    <a href="#" class="dropbtn">PYQ <i class="fa-solid fa-chevron-down"></i></a>
-                    <div class="dropdown-content">
-                        <a href="#">1st Semester</a>
-                        <a href="#">2nd Semester</a>
-                        <a href="#">3rd Semester</a>
-                        <a href="#">4th Semester</a>
-                        <a href="#">5th Semester</a>
-                        <a href="#">6th Semester</a>
-                        <a href="#">7th Semester</a>
-                        <a href="#">8th Semester</a>
-                    </div>
-                </li>
-
-                <li class="dropdown">
-                    <a href="#" class="dropbtn">Syllabus <i class="fa-solid fa-chevron-down"></i></a>
-                    <div class="dropdown-content">
-                        <a href="#">1st Semester</a>
-                        <a href="#">2nd Semester</a>
-                        <a href="#">3rd Semester</a>
-                        <a href="#">4th Semester</a>
-                        <a href="#">5th Semester</a>
-                        <a href="#">6th Semester</a>
-                        <a href="#">7th Semester</a>
-                        <a href="#">8th Semester</a>
-                    </div>
-                </li>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">InternKey</div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Contact</a></li>
             </ul>
 
-            <!-- Notification Bell -->
-            <div class="notification-dropdown">
-                <div class="notification-btn">
-                    <i class="fa-solid fa-bell"></i>
-                    <span class="notification-count">3</span>
-                </div>
-                
-                <div class="notification-content">
-                    <div class="notification-header">
-                        <h3>Notifications</h3>
-                    </div>
-                    
-                    <div class="notification-item">
-                        <i class="fa-solid fa-briefcase"></i>
-                        <div class="notif-text">
-                            <p><strong>Google</strong> has a new Summer Internship opening</p>
-                            <span class="time">2 hours ago</span>
-                        </div>
-                    </div>
-                    
-                    <div class="notification-item">
-                        <i class="fa-solid fa-trophy"></i>
-                        <div class="notif-text">
-                            <p>Your PYQ for 4th Semester has been updated</p>
-                            <span class="time">Yesterday</span>
-                        </div>
-                    </div>
-                    
-                    <div class="notification-item">
-                        <i class="fa-solid fa-user-plus"></i>
-                        <div class="notif-text">
-                            <p>Microsoft invited you to apply for SDE Internship</p>
-                            <span class="time">3 days ago</span>
-                        </div>
-                    </div>
-                    
-                    <div class="notification-item">
-                        <i class="fa-solid fa-book"></i>
-                        <div class="notif-text">
-                            <p>New syllabus uploaded for 6th Semester</p>
-                            <span class="time">1 week ago</span>
-                        </div>
-                    </div>
-
-                    <div class="notification-footer">
-                        <a href="#" class="read-more">Read More</a>
-                    </div>
-                </div>
+            <!-- Right: Auth Buttons -->
+            <div class="auth-buttons">
+                <button class="login-btn">Login</button>
+                <button class="register-btn">Register</button>
             </div>
+        </nav>
+    </header>
 
-            <!-- Profile Section -->
-            <div class="profile-dropdown">
-                <div class="profile-btn">
-                    <img src="https://via.placeholder.com/40" alt="Profile" class="profile-pic">
-                    <i class="fa-solid fa-chevron-down"></i>
-                </div>
-                
-                <div class="profile-content">
-                    <div class="profile-header">
-                        <img src="https://via.placeholder.com/80" alt="Profile" class="profile-pic-big">
-                        <div>
-                            <h3>Aman Kumar</h3>
-                            <p>your.email@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="profile-divider"></div>
-                    <a href="#"><i class="fa-solid fa-user"></i> My Profile</a>
-                    <a href="#"><i class="fa-solid fa-bookmark"></i> Saved Internships</a>
-                    <a href="#"><i class="fa-solid fa-cog"></i> Settings</a>
-                    <div class="profile-divider"></div>
-                    <a href="#" class="logout"><i class="fa-solid fa-sign-out-alt"></i> Logout</a>
-                </div>
-            </div>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome The <span>Intern Key</span></h1>
+            <p> Our  company has vision to 
+                build the best company of 
+                Internship, PYQ, Syllabus,we bridge 
+                the gap between student.
+            </p>
+            <p> Tech company for providing a 
+                best  service and experience , 
+                our  vision  has  to build a 
+                webpage. 
+            </p>
+            <button class="cta-btn">Get Started Free →</button>
         </div>
-    </nav>
+        <div class="hero-bg"></div>
+    </section>
 
-    <!-- Main Content Area -->
-    <main class="main-content">
-        <h1>Welcome to InternKey</h1>
-        <p class="subtitle">Here are some quick links to get started:</p>
-
-        <!-- Quick Links Section -->
-        <div class="quick-links">
-            <a href="#" class="quick-card">
-                <i class="fa-solid fa-briefcase"></i>
-                <h3>Internship Opportunities</h3>
-                <p>Explore 1000+ internships from top companies like Google, Microsoft, Amazon & more.</p>
-            </a>
-
-            <a href="#" class="quick-card">
-                <i class="fa-solid fa-file-alt"></i>
-                <h3>Previous Year Questions</h3>
-                <p>Download PYQs of all semesters with solutions. Last 10 years papers available.</p>
-            </a>
-
-            <a href="#" class="quick-card">
-                <i class="fa-solid fa-book"></i>
-                <h3>Complete Syllabus</h3>
-                <p>Latest university syllabus for all 8 semesters. Updated for 2025-26 session.</p>
-            </a>
-
-            <a href="#" class="quick-card">
-                <i class="fa-solid fa-chart-line"></i>
-                <h3>Resume Builder</h3>
-                <p>Create ATS-friendly resume in minutes. Get tips from placement experts.</p>
-            </a>
-
-            <a href="#" class="quick-card">
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why Choose internkey?</h2>
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Hire! Intership</h3>
+                <p>Search in InternKey Webpage</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Pyq</h3>
+                <p>All Semester PYQ Available!</p>
+            </div>
+            <div class="card">
                 <i class="fa-solid fa-users"></i>
-                <h3>Student Community</h3>
-                <p>Join discussions, ask doubts, share experiences with other engineering students.</p>
-            </a>
-            <a href="#" class="quick-card">
-                <i class="fa-solid fa-file-alt"></i>
-                <h3>BEU Toper Student</h3>
-                <p>Download Toper List Current Year.</p>
-            </a>
+                <h3>Team Collaboration</h3>
+                <p>Prince Raj, Shubham Raj, Aman Kumar,</p>
+                <p>Sonu Kumar Jha, Sahil Kumar, Himanshu Kumar.</p> 
+            </div>
         </div>
-    </main>
+    </section>
 
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
 </body>
 </html>
